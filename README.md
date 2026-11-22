@@ -32,13 +32,13 @@
   <tr>
     <td width="50%">
       <h3>📱 MyBiz</h3>
-      <img src="https://img.shields.io/badge/%F0%9F%8F%86_%EC%9E%A5%EB%A0%A4%EC%83%81(%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4%EC%83%81)-FFD700?style=flat-square"/>
+      <img src="https://img.shields.io/badge/%F0%9F%8F%86_%EC%9D%B8%ED%95%98%EA%B3%B5%EC%A0%84_%ED%95%B4%EC%BB%A4%ED%86%A4_%EC%9E%A5%EB%A0%A4%EC%83%81(%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4%EC%83%81)-FFD700?style=flat-square"/>
       <br/>
       <p>소상공인 대상 AI 비서 앱 (Flutter)<br/>
       매출분석 · 리뷰분석 · AI 광고생성 · 정부정책정보 · AI챗봇</p>
       <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-      <br/><sub>2025.06 ~ 2025.08 · Frontend 담당 · 인하공전 해커톤</sub>
+      <br/><sub>2025.06 ~ 2025.08 · Frontend 담당</sub>
     </td>
     <td width="50%">
       <h3>🧳 MongleTrip</h3>
@@ -68,7 +68,7 @@
       <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
       <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-      <br/><sub>졸업작품 · 개인 프로젝트 · 2026.11.11 발표</sub>
+      <br/><sub>3학년 2학기 · 개인 프로젝트</sub>
     </td>
   </tr>
 </table>
