@@ -75,7 +75,7 @@
     </td>
     <td width="50%">
       <h3>🤟 손말잇기</h3>
-      <img src="https://img.shields.io/badge/%F0%9F%8F%86_%EC%BA%A1%EC%8A%A4%ED%86%A4%EB%94%94%EC%9E%90%EC%9D%B8_%EA%B2%BD%EC%A7%84%EB%8C%80%ED%9A%8C_%EC%B0%B8%EA%B0%80-FFD700?style=flat-square"/>
+      <img src="https://img.shields.io/badge/%F0%9F%8F%86_AI_%EC%BA%A1%EC%8A%A4%ED%86%A4%EB%94%94%EC%9E%90%EC%9D%B8_%EA%B2%BD%EC%A7%84%EB%8C%80%ED%9A%8C_%EC%9A%B0%EC%88%98%EC%83%81-FFD700?style=flat-square"/>
       <br/>
       <p>AI 기반 수어 학습/대화 플랫폼 (캡스톤)<br/>
       MediaPipe 관절 좌표 추출 · LSTM 수어 인식 모델 학습 · LLM(GPT-4o-mini) 기반 대화 시뮬레이션</p>
