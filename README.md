@@ -55,7 +55,7 @@
       <br/><sub>2025.06 ~ 2025.08 · Frontend 담당</sub>
     </td>
     <td width="50%">
-      <h3>🧳 MongleTrip</h3>
+      <h3>🧳 MongleTrip <a href="https://github.com/shj02/MongleTrip.git">🔗</a></h3>
       <p>AI 협업형 여행 플래너<br/>
       Gemini API 연동 · AI 추천 일정 조율 · 후보지 투표 · 예산 정산 · 커뮤니티</p>
       <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white"/>
@@ -65,7 +65,7 @@
   </tr>
   <tr>
     <td width="50%">
-      <h3>♻️ Re:Born</h3>
+      <h3>♻️ Re:Born <a href="https://github.com/shj02/ReBorn.git">🔗</a></h3>
       <p>AI 기반 업사이클링 & 전문가 연결 플랫폼<br/>
       ML Kit 연동 · Gemini API · FastAPI AI 서버 · 리폼 가이드 알고리즘</p>
       <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
@@ -74,7 +74,7 @@
       <br/><sub>3학년 1학기 · 백엔드+프론트엔드</sub>
     </td>
     <td width="50%">
-      <h3>🤟 손말잇기</h3>
+      <h3>🤟 손말잇기 <a href="https://github.com/shj02/Sonmalitgi.git">🔗</a></h3>
       <img src="https://img.shields.io/badge/%F0%9F%8F%86_AI_%EC%BA%A1%EC%8A%A4%ED%86%A4%EB%94%94%EC%9E%90%EC%9D%B8_%EA%B2%BD%EC%A7%84%EB%8C%80%ED%9A%8C_%EC%9A%B0%EC%88%98%EC%83%81-FFD700?style=flat-square"/>
       <br/>
       <p>AI 기반 수어 학습/대화 플랫폼 (캡스톤)<br/>
