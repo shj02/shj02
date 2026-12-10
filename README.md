@@ -51,16 +51,6 @@
       <br/><sub>2025.06 ~ 2025.08 · Frontend 담당</sub>
     </td>
     <td width="50%">
-      <h3>🧳 MongleTrip <a href="https://github.com/shj02/MongleTrip.git">🔗</a></h3>
-      <p>AI 협업형 여행 플래너<br/>
-      Gemini API 연동 · AI 추천 일정 조율 · 후보지 투표 · 예산 정산 · 커뮤니티</p>
-      <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=java&logoColor=white"/>
-      <br/><sub>2학년 2학기 · 팀장 / 백엔드+프론트엔드</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
       <h3>♻️ Re:Born <a href="https://github.com/shj02/ReBorn.git">🔗</a></h3>
       <p>AI 기반 업사이클링 & 전문가 연결 플랫폼<br/>
       ML Kit 연동 · Gemini API · FastAPI AI 서버 · 리폼 가이드 알고리즘</p>
@@ -69,6 +59,8 @@
       <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
       <br/><sub>3학년 1학기 · 백엔드+프론트엔드</sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%">
       <h3>🤟 손말잇기 <a href="https://github.com/shj02/Sonmalitgi.git">🔗</a></h3>
       <img src="https://img.shields.io/badge/%F0%9F%8F%86_AI_%EC%BA%A1%EC%8A%A4%ED%86%A4%EB%94%94%EC%9E%90%EC%9D%B8_%EA%B2%BD%EC%A7%84%EB%8C%80%ED%9A%8C_%EC%9A%B0%EC%88%98%EC%83%81-FFD700?style=flat-square"/>
@@ -79,6 +71,14 @@
       <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
       <br/><sub>3학년 2학기 · 개인 프로젝트</sub>
+    </td>
+    <td width="50%">
+      <h3>🫧 hoootime <a href="https://github.com/shj02/hoootime.git">🔗</a></h3>
+      <p>잠깐 나와서 한 대, 후~ 하고 가는 3D 광장<br/>
+      세계 랜드마크 앞에 모여 함께 쉬는 실시간 3D 메타버스 · 현지 시각 반영 · 같이하기 기능</p>
+      <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
+      <br/><sub>개인 프로젝트</sub>
     </td>
   </tr>
 </table>
