@@ -1,46 +1,42 @@
-<h2 align="center">✨ Skills & 🛠 Tools</h2>
-<table align="center">
-  <tr>
-    <td width="33%" align="center" valign="top">
-      <h3>✨ Skills</h3>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white"/>
-      <br/>
-      <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white"/>
-      <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-      <br/>
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-      <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-    </td>
-    <td width="33%" align="center" valign="top">
-      <h3>🛠 Tools</h3>
-      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-      <br/>
-      <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
-      <br/>
-      <img src="https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
-    </td>
-    <td width="33%" align="center" valign="top">
-      <h3>🤖 AI/API</h3>
-      <img src="https://img.shields.io/badge/Gemini%20API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white"/>
-      <br/>
-      <img src="https://img.shields.io/badge/OpenAI%20API-412991?style=for-the-badge&logo=openai&logoColor=white"/>
-      <br/>
-      <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-      <br/>
-      <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white"/>
-    </td>
-  </tr>
-</table>
+<div align="center">
 
-<br/>
+<img src="https://github.com/shj02.png" width="140" alt="SON HYEJI" style="border-radius:50%" />
 
-<h2 align="center">🚀 Projects</h2>
+# SON HYEJI
+
+### Full-Stack Developer · AI 기반 서비스 개발
+
+<p>🏫 인하공업전문대학 2024.03 ~ 2027.02</p>
+
+<a href="https://github.com/shj02"><img src="https://img.shields.io/badge/GitHub-shj02-181717?style=flat&logo=github" /></a>
+<a href="mailto:sonhyeji05219@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat&logo=gmail&logoColor=white" /></a>
+
+</div>
+
+---
+
+## 👋 About me
+
+협업과 소통을 통해 사용자가 원하는 답을 찾아가는 개발자입니다.
+
+다양한 프로젝트 경험을 바탕으로 함께 성장하는 개발자입니다.
+
+🎯 AI 기술을 실제 서비스에 녹여 문제를 해결하는 것에 관심이 많습니다.
+
+---
+
+## 🏆 Certifications & Awards
+
+- 인하공업전문대학교 컴퓨터정보공학과 해커톤 대회 장려상(아이디어상) — 2025.09
+- Japanese Winter Program 2025 (Session 2) · Japan University of Economics — 2026.02
+- JLPT N2 — 2026.08
+- 2026 글로벌리더십 챌린지 (온라인 클래스 부문 우수 수료) · 재단법인 NSI — 2026.07
+- [Google AI Professional Certificate](https://www.coursera.org/account/accomplishments/professional-cert/certificate/BW1HRLIVAYKL) · Coursera — 2026.08
+- 인하공업전문대학교 AI캡스톤디자인 경진대회 우수상 — 2026.11
+
+---
+
+## 🚀 Featured projects
 
 <table align="center">
   <tr>
@@ -87,9 +83,59 @@
   </tr>
 </table>
 
-<br/>
+---
 
-<h2 align="center">📊 Most Used Languages 🔥 Solved.ac</h2>
+## 🛠️ Tech stack
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+
+**Backend**
+
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+
+**Frontend & Mobile**
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+
+**Database & Cloud**
+
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+
+**AI/API**
+
+![Gemini API](https://img.shields.io/badge/Gemini%20API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![OpenAI API](https://img.shields.io/badge/OpenAI%20API-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
+
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![VSCode](https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+
+---
+
+## 📈 Activity
+
+<p align="center">
+<img src="https://www.gitskins.com/api/section/heatmap?username=shj02&theme=github-dark&mode=dark" width="100%" alt="shj02 contribution activity" />
+</p>
+
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=shj02&layout=compact&theme=tokyonight&hide_border=true" height="200"/>
   &nbsp;&nbsp;
@@ -97,3 +143,15 @@
     <img src="https://mazassumnida.wtf/api/v2/generate_badge?boj=shj0218" height="200"/>
   </a>
 </p>
+
+---
+
+<div align="center">
+
+### 함께 성장할 기회를 찾고 있습니다
+
+AI 기반 서비스를 기획하고 만든 경험을 바탕으로, 더 많은 사람들에게 도움이 되는 서비스를 만들고 싶습니다.
+
+</div>
+
+<p align="center"><sub>shj0218 · GitHub README</sub></p>
