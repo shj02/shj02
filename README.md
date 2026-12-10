@@ -136,14 +136,6 @@
 <img src="https://www.gitskins.com/api/section/heatmap?username=shj02&theme=github-dark&mode=dark" width="100%" alt="shj02 contribution activity" />
 </p>
 
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=shj02&layout=compact&theme=tokyonight&hide_border=true" height="200"/>
-  &nbsp;&nbsp;
-  <a href="https://solved.ac/shj0218">
-    <img src="https://mazassumnida.wtf/api/v2/generate_badge?boj=shj0218" height="200"/>
-  </a>
-</p>
-
 ---
 
 <div align="center">
