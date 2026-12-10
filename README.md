@@ -130,14 +130,6 @@
 
 ---
 
-## 📈 Activity
-
-<p align="center">
-<img src="https://www.gitskins.com/api/section/heatmap?username=shj02&theme=github-dark&mode=dark" width="100%" alt="shj02 contribution activity" />
-</p>
-
----
-
 <div align="center">
 
 ### 함께 성장할 기회를 찾고 있습니다
