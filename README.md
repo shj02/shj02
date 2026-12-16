@@ -81,6 +81,19 @@
       <br/><sub>개인 프로젝트</sub>
     </td>
   </tr>
+  <tr>
+    <td width="50%">
+      <h3>🪐 외계행성 거주 가능성 예측 <a href="https://github.com/shj02/exoplanet-habitability-prediction.git">🔗</a></h3>
+      <p>지구유사지수(ESI) 기반 머신러닝 분석<br/>
+      랜덤포레스트 회귀(R² 0.97) · 핵심 변수 도출 · 후속 관측 우선순위 선별</p>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+      <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
+      <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
+      <br/><sub>2026.12 · 데이터분석 기말 프로젝트</sub>
+    </td>
+    <td width="50%">
+    </td>
+  </tr>
 </table>
 
 ---
