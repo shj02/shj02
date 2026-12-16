@@ -27,12 +27,12 @@
 
 ## 🏆 Certifications & Awards
 
-- 인하공업전문대학교 컴퓨터정보공학과 해커톤 대회 장려상(아이디어상) — 2025.09
+- 인하공업전문대학교 컴퓨터정보공학과 해커톤 대회 **아이디어상** — 2025.09
 - Japanese Winter Program 2025 (Session 2) · Japan University of Economics — 2026.02
 - JLPT N2 — 2026.08
 - 2026 글로벌리더십 챌린지 (온라인 클래스 부문 우수 수료) · 재단법인 NSI — 2026.07
 - [Google AI Professional Certificate](https://www.coursera.org/account/accomplishments/professional-cert/certificate/BW1HRLIVAYKL) · Coursera — 2026.08
-- 인하공업전문대학교 AI캡스톤디자인 경진대회 우수상 — 2026.11
+- 인하공업전문대학교 AI캡스톤디자인 경진대회 **우수상** — 2026.11
 
 ---
 
@@ -42,7 +42,7 @@
   <tr>
     <td width="50%">
       <h3>📱 MyBiz</h3>
-      <img src="https://img.shields.io/badge/%F0%9F%8F%86_%EC%9D%B8%ED%95%98%EA%B3%B5%EC%A0%84_%ED%95%B4%EC%BB%A4%ED%86%A4_%EC%9E%A5%EB%A0%A4%EC%83%81(%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4%EC%83%81)-FFD700?style=flat-square"/>
+      <img src="https://img.shields.io/badge/%F0%9F%8F%86_%EC%9D%B8%ED%95%98%EA%B3%B5%EC%A0%84_%ED%95%B4%EC%BB%A4%ED%86%A4_%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4%EC%83%81-FFD700?style=flat-square"/>
       <br/>
       <p>소상공인 대상 AI 비서 앱 (Flutter)<br/>
       매출분석 · 리뷰분석 · AI 광고생성 · 정부정책정보 · AI챗봇</p>
