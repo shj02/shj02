@@ -25,14 +25,19 @@
 
 ---
 
-## 🏆 Certifications & Awards
+## 📑 Certifications
 
-- 인하공업전문대학교 컴퓨터정보공학과 해커톤 대회 **아이디어상** — 2025.09
 - Japanese Winter Program 2025 (Session 2) · Japan University of Economics — 2026.02
 - JLPT N2 — 2026.08
 - 2026 글로벌리더십 챌린지 (온라인 클래스 부문 우수 수료) · 재단법인 NSI — 2026.07
 - [Google AI Professional Certificate](https://www.coursera.org/account/accomplishments/professional-cert/certificate/BW1HRLIVAYKL) · Coursera — 2026.08
-- 인하공업전문대학교 AI캡스톤디자인 경진대회 **우수상** — 2026.11
+- 정보처리산업기사 · 한국산업인력공단 - 2026.12
+
+---
+
+## 🏆 Awards
+- 인하공업전문대학교 컴퓨터정보공학과 해커톤 대회 **아이디어상** (MyBiz) — 2025.09
+- 인하공업전문대학교 AI캡스톤디자인 경진대회 **우수상** (손말잇기) — 2026.11
 
 ---
 
